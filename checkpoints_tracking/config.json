@@ -1,0 +1,32 @@
+{
+    "data_root": "/home/trungphuc/flowmobile/BrackishMOT",
+    "clip_length": 4,
+    "img_size": [
+        224,
+        224
+    ],
+    "min_obj_size": 20,
+    "max_objects": 10,
+    "latent_dim_obj": 64,
+    "latent_dim_bg": 256,
+    "use_vit": false,
+    "vit_embed_dim": 384,
+    "vit_depth": 6,
+    "vit_heads": 6,
+    "use_tracking_attention": true,
+    "snr_db": 10.0,
+    "bg_threshold": 0.8,
+    "batch_size": 2,
+    "num_epochs": 50,
+    "lr": 0.0001,
+    "lambda_rate": 0.001,
+    "lambda_comp": 0.1,
+    "lambda_attention": 0.01,
+    "lambda_tracking": 0.1,
+    "target_bg_rate": 0.3,
+    "num_workers": 4,
+    "save_dir": "./checkpoints_tracking",
+    "val_interval": 5,
+    "reid_model_path": "best_reid_model.pth",
+    "lambda_identity": 0.5
+}
